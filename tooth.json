@@ -8,7 +8,8 @@
     "description": "解除命名牌的使用限制",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "game-mechanics"
     ],
     "avatar_url": ""
   },
